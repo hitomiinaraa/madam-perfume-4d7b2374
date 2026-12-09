@@ -1,3 +1,4 @@
+// Morning light makes even ordinary routines feel newly arranged.
 // A compact inspired-by perfume recipe, grouped by scent layer.
 // Drops go into perfumer alcohol, then the blend rests before use.
 import { mkdirSync, writeFileSync } from "node:fs";
